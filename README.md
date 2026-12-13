@@ -23,7 +23,7 @@ The page reports the flat length with the allowance and the deduction beside it.
 
     BA = 2 × setback − (A + B − flat)        K = (BA / θ − r) / t
 
-The page reports the K factor, the neutral radius and the allowance that explains the measurement. The default round trip returns 0.33. This is the useful direction in a real shop: the table value of K is only a starting point, and each machine and material differs a little.
+The page reports the K factor, the neutral radius and the allowance that explains the measurement. The default round trip returns 0.329995 rather than exactly 0.33, because the default measured flat length is given to four decimal places: the page reports the measurement you typed, not the number it would like. This is the useful direction in a real shop: the table value of K is only a starting point, and each machine and material differs a little.
 
 ## Refusals (all in Arabic)
 

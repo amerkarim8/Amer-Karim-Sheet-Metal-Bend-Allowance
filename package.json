@@ -1,0 +1,8 @@
+{
+"name": "amer-karim-sheet-metal-bend-allowance",
+"private": true,
+"scripts": {
+"test": "node --test"
+},
+"license": "MIT"
+}
